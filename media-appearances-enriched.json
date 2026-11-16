@@ -4,8 +4,42 @@
   "x": "https://x.com/seanbmcnulty",
   "compiled_at": "2026-09-08",
   "notes": "Merged from prior research + X archive (get_users_posts, 2 pages ~181 posts, ~$0.18) + LinkedIn scrape (linkedin-media-posts.json; Spotify House View deep link retained in note). Prefer bloomberg.com primary URLs over LinkedIn/reprint bridges when available. Kept distinct NY Post and JoongAng Ilbo syndications. Added Korean outlet syndications + new English Bloomberg/Decrypt/Talos from media-korean-finds.json and media-web-search-new.json (deduped by URL).",
-  "count": 71,
+  "count": 74,
   "appearances": [
+    {
+      "date": "2026-11-14",
+      "outlet": "Edaily",
+      "title": "Bitcoin Falls Below $70,000 for the First Time in Three Months… \"Buyers Have Disappeared\"",
+      "url": "https://en.edaily.co.kr/news/eda202611145086/",
+      "type": "Article",
+      "note": "Edaily (English edition) coverage of the $70,000 break; attributes Sean McNulty, derivatives trader at AQC Tech.",
+      "quote": "As the Bitcoin price fell below $70,000, more than $1 billion in leveraged long positions were forcibly liquidated, which triggered further selling pressure.",
+      "attribution": "Edaily (English edition)",
+      "thumbnail": "images/media/2026-11-14-edaily-bitcoin-below-70000.jpg"
+    },
+    {
+      "date": "2026-11-13",
+      "outlet": "Bloomberg",
+      "title": "Bitcoin Slides Below $70,000 as Inflation Concerns Hurt Crypto",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/13/bitcoin-slides-below-us-70-000-as-inflation-concerns-hurt-crypto",
+      "type": "quote",
+      "note": "Quoted on more than $1 billion of leveraged longs being forced out after BTC broke below $70,000 (Bloomberg via Free Malaysia Today).",
+      "quote": "Once it broke below US$70,000, over US$1 billion of leveraged longs were forced out, which fed more selling.",
+      "attribution": "Bloomberg (via Free Malaysia Today)",
+      "thumbnail": "images/media/2026-11-13-bitcoin-slides-below-70000-inflation.jpg"
+    },
+    {
+      "date": "2026-11-13",
+      "outlet": "Financial News (fnnews)",
+      "title": "\"젠슨 황 날아가자 173조 녹아내렸다\"… 7만 달러 깨진 비트코인 '대참사'",
+      "url": "https://www.fnnews.com/news/202611132027173874",
+      "type": "Article",
+      "note": "Korean coverage of the BTC break below $70,000; attributes 션 맥널티, derivatives trader at AQC Tech. Primary KR URL.",
+      "quote": "비트코인이 7만 달러 아래로 내려간 직후 가격 상승에 베팅했던 레버리지 롱 포지션 물량이 10억 달러(약 1조 4000억 원) 이상 강제 청산됐다",
+      "quote_ko": "비트코인이 7만 달러 아래로 내려간 직후 가격 상승에 베팅했던 레버리지 롱 포지션 물량이 10억 달러(약 1조 4000억 원) 이상 강제 청산됐다",
+      "attribution": "Financial News (Korea)",
+      "thumbnail": "images/media/2026-11-13-fnnews-bitcoin-below-70000.jpg"
+    },
     {
       "date": "2026-11-04",
       "outlet": "Bloomberg",
