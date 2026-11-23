@@ -4,8 +4,19 @@
   "x": "https://x.com/seanbmcnulty",
   "compiled_at": "2026-09-08",
   "notes": "Merged from prior research + X archive (get_users_posts, 2 pages ~181 posts, ~$0.18) + LinkedIn scrape (linkedin-media-posts.json; Spotify House View deep link retained in note). Prefer bloomberg.com primary URLs over LinkedIn/reprint bridges when available. Kept distinct NY Post and JoongAng Ilbo syndications. Added Korean outlet syndications + new English Bloomberg/Decrypt/Talos from media-korean-finds.json and media-web-search-new.json (deduped by URL).",
-  "count": 74,
+  "count": 75,
   "appearances": [
+    {
+      "date": "2026-11-20",
+      "outlet": "EMARKETER",
+      "title": "What the Binance Hack Reveals About Cryptocurrency | Behind the Numbers",
+      "url": "https://www.emarketer.com/content/podcast-what-binance-hack-reveals-about-cryptocurrency-behind-numbers",
+      "type": "Podcast",
+      "note": "EMARKETER Behind the Numbers podcast episode on the Binance hack; host Marcus Johnson cites Sean McNulty, derivatives trader at AQC Tech.",
+      "quote": "People see this as the tip of the iceberg and expect more hacks to happen given the AI capabilities. If Binance, the world's largest exchange, can be hacked, then no one is safe.",
+      "attribution": "EMARKETER, Behind the Numbers podcast",
+      "thumbnail": "images/media/2026-11-20-emarketer-binance-hack-podcast.svg"
+    },
     {
       "date": "2026-11-14",
       "outlet": "Edaily",
