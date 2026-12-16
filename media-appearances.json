@@ -4,8 +4,36 @@
   "x": "https://x.com/seanbmcnulty",
   "compiled_at": "2026-09-08",
   "notes": "Merged from prior research + X archive (get_users_posts, 2 pages ~181 posts, ~$0.18) + LinkedIn scrape (linkedin-media-posts.json; Spotify House View deep link retained in note). Prefer bloomberg.com primary URLs over LinkedIn/reprint bridges when available. Kept distinct NY Post and JoongAng Ilbo syndications. Added Korean outlet syndications + new English Bloomberg/Decrypt/Talos from media-korean-finds.json and media-web-search-new.json (deduped by URL).",
-  "count": 75,
+  "count": 76,
   "appearances": [
+    {
+      "date": "2026-12-15",
+      "outlet": "Bloomberg",
+      "title": "Bitcoin Falls Back Below $45,000 as Risk Appetite Falters",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns",
+      "type": "Quote",
+      "note": "Bloomberg (Matthew Brockett), 15 Dec 2026. Quotes Sean McNulty, derivatives trader at AQC Tech: crypto was following broader risk assets lower, not reacting to a crypto-specific trigger. Quote verified against the bylined Bloomberg syndication on Moneyweb and the Bloomberg version on Yahoo Finance.",
+      "quote": "Crypto is following risk assets lower today, with nothing crypto-specific behind the move itself",
+      "attribution": "Sean McNulty, derivatives trader at AQC Tech — Bloomberg (Matthew Brockett)",
+      "thumbnail": "images/media/2026-12-15-bloomberg-bitcoin-risk-appetite-falters.jpg",
+      "also_covered_by": [
+        {
+          "outlet": "Moneyweb (Bloomberg syndication)",
+          "date": "2026-12-15",
+          "url": "https://www.moneyweb.co.za/moneyweb-crypto/bitcoin/bitcoin-falls-below-45-000-as-macro-headwinds-add-to-pressure/"
+        },
+        {
+          "outlet": "Dân trí via Vietnam.vn",
+          "date": "2026-12-15",
+          "url": "https://www.vietnam.vn/en/sau-nhip-giam-sau-dieu-gi-dang-kim-chan-da-phuc-hoi-cua-bitcoin"
+        },
+        {
+          "outlet": "ShiftHash",
+          "date": "2026-12-16",
+          "url": "https://blog.getshifthash.com/bitcoin-falls-below-44000-december-2026"
+        }
+      ]
+    },
     {
       "date": "2026-11-20",
       "outlet": "EMARKETER",
