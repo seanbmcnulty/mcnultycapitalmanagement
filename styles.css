@@ -724,13 +724,24 @@ a:hover {
 .about-links {
   margin-top: 1.25rem !important;
 }
-.about-links a {
-  font-weight: 600;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(163, 0, 0, 0.35);
+.about-links .btn-linkedin {
+  gap: 0.55rem;
+  min-height: 2.6rem;
+  padding: 0.55rem 1.15rem;
+  font-size: 0.92rem;
+  background: var(--surface);
+  color: var(--green-dark);
+  border-color: var(--green);
 }
-.about-links a:hover {
-  border-bottom-color: #a30000;
+.about-links .btn-linkedin:hover {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}
+.about-links .linkedin-icon {
+  flex: none;
+  width: 1.05rem;
+  height: 1.05rem;
 }
 
 /* Tools cards */
